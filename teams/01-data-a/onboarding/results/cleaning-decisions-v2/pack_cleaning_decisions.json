@@ -60,10 +60,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -130,10 +130,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -200,10 +200,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -270,10 +270,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -340,10 +340,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -410,10 +410,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -480,10 +480,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -550,10 +550,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -620,10 +620,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -690,10 +690,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -760,10 +760,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -830,10 +830,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -900,10 +900,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -970,10 +970,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1040,10 +1040,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1110,10 +1110,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1180,10 +1180,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1250,10 +1250,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1320,10 +1320,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1390,10 +1390,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1460,10 +1460,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1530,10 +1530,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1600,10 +1600,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1670,10 +1670,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1740,10 +1740,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1810,10 +1810,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1880,10 +1880,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -1950,10 +1950,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2020,10 +2020,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2090,10 +2090,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2160,10 +2160,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2230,10 +2230,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2300,10 +2300,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2370,10 +2370,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); config/data files hold deploy logins and keys: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2440,10 +2440,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2510,10 +2510,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2580,10 +2580,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2650,10 +2650,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2720,10 +2720,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2790,10 +2790,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2860,10 +2860,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -2930,10 +2930,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3000,10 +3000,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3070,10 +3070,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3140,10 +3140,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3210,10 +3210,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3280,10 +3280,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3350,10 +3350,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3420,10 +3420,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3490,10 +3490,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3560,10 +3560,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3630,10 +3630,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3700,10 +3700,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3770,10 +3770,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3840,10 +3840,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3910,10 +3910,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -3980,10 +3980,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4050,10 +4050,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4120,10 +4120,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4190,10 +4190,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4260,10 +4260,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4330,10 +4330,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4400,10 +4400,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4470,10 +4470,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4540,10 +4540,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4610,10 +4610,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4680,10 +4680,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4750,10 +4750,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4820,10 +4820,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4890,10 +4890,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -4960,10 +4960,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5030,10 +5030,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); shell/build/ops files are full of logins: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5100,10 +5100,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); mostly natural language: the email-only commits transfer leaves phones/addresses in prose; use the prose F1 path (sci-finepdfs reference), as for row 88; also in proof-pile-2 algebraic-stack (rows 126-141): dedup",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5170,10 +5170,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5240,10 +5240,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5310,10 +5310,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5380,10 +5380,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5450,10 +5450,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5520,10 +5520,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5590,10 +5590,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); config/data files hold deploy logins and keys: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5660,10 +5660,10 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); no parser reference, so email-only runs on the whole text; adequate for this language, where login strings are rare; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
       "script": "Latn",
       "source_key": "eafab670fd8e680e",
@@ -5721,10 +5721,10 @@
       "proposed_profile": "preserve-f1-v2",
       "proposed_rule_ids": [],
       "reference_packs": [],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "BLOCKED",
+      "review_notes": "no executable pack: the Hub dataset is an index of Software Heritage file IDs, not document text (external retrieval needed); gated; mixed languages need per-language routing; revision does not match the intake",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "611ef38fbfab78b65b38be47e870e4b3d70de038",
       "script": "Latn",
       "source_key": "d92ad0991cade6d4",
@@ -5782,10 +5782,10 @@
       "proposed_profile": "preserve-f1-v2",
       "proposed_rule_ids": [],
       "reference_packs": [],
-      "review_disposition": "PENDING",
-      "review_notes": "",
-      "review_status": "REQUESTED",
-      "reviewer": "TEJASKUMAR-REDDY-J; aneeshads",
+      "review_disposition": "BLOCKED",
+      "review_notes": "no executable pack: the Hub dataset is an index, content needs retrieval from the-stack-v2; mixed languages need per-language routing; revision does not match the intake",
+      "review_status": "COMPLETED",
+      "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "eeec5caac5cc3758a18f1d3ba4416837a9ba814c",
       "script": "Latn",
       "source_key": "2b95357ce14c0fc6",
@@ -7732,8 +7732,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers. So this F1 adds little and pasted commands hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
@@ -7802,8 +7802,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "card: PII removed upstream (StarCoder pipeline); email-only on top is fine; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); notebook shell cells and connection strings hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
@@ -7872,8 +7872,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "card: PII removed upstream (StarCoder pipeline); email-only on top is fine; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); notebook shell cells and connection strings hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
@@ -7942,8 +7942,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "card: PII removed upstream (StarCoder pipeline); email-only on top is fine; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); notebook shell cells and connection strings hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
@@ -8012,8 +8012,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "card: PII removed upstream (StarCoder pipeline); email-only on top is fine; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "card: PII removed upstream (StarCoder pipeline); notebook shell cells and connection strings hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
@@ -8152,8 +8152,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers. So this F1 adds little and pasted commands hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "1ba0d4f31e4c3b6d8586505669841432a19b8c16",
@@ -8222,8 +8222,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "PII redacted and duplicates removed upstream (StarCoder2); same Meta Kaggle Code notebooks as the in-38 cadj-notebooks pack (HuggingFaceTB/issues-kaggle-notebooks): dedup against it, may add little; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "PII redacted and duplicates removed upstream (StarCoder2); notebooks hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; same Meta Kaggle Code notebooks as the in-38 cadj-notebooks pack (HuggingFaceTB/issues-kaggle-notebooks): dedup against it, may add little; the in-38 code packs also run the secret rules DA-E3-003/DA-E3-004, which preserve-f1-v2 does not carry - add them when this moves to the code family",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "1ba0d4f31e4c3b6d8586505669841432a19b8c16",
@@ -8292,8 +8292,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers. So this F1 adds little and pasted commands hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "ef882ad1ed8274340e8fc9bac087c903f2f75396",
@@ -8362,8 +8362,8 @@
       "reference_packs": [
         "cadj-commits"
       ],
-      "review_disposition": "PROCEED_TO_INTEGRATION_CANDIDATE",
-      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
+      "review_disposition": "CHANGES_NEEDED",
+      "review_notes": "upstream already masked emails, IPs, secret keys and author usernames (Stack issues card; StarCoder2 issues also names and passwords via StarPII); phones/addresses stay, the same choice as in-38 cadj-commits, whose phone regex hit IPs and part numbers. So this F1 adds little and pasted commands hit the login false positive: tested on the pinned cleaner (b9e78f73): with no parser the email-only F1 runs on the whole text and masks login targets - 'ssh ubuntu@ec2-...amazonaws.com', 'scp deploy@host:/srv', 'psql postgres@db.internal.io' all become <EMAIL>, and 'https://user:token@github.com' is mangled (only git@github.com survives); the in-38 cleaner deferred cadj-notebooks and cadj-stackexchange for this false hit. Fix: keep user@host when it is a login (after ssh/scp/rsync/sftp/psql/mysql, before ':' or a path, or in URL userinfo), or run F1 only in comments/strings with a parser; same GitHub issues as rows 111, 117, 119 and 120 (Stack v1 / StarCoder2 issues): keep one, dedup before counting",
       "review_status": "COMPLETED",
       "reviewer": "TEJASKUMAR-REDDY-J",
       "revision": "cc9b33d634f468760e05aead182e722ad2242c08",
