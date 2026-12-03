@@ -1,0 +1,6 @@
+Onboarding suite on the trial merge (PRD-2 cee3d4b3 + PRD-1 ad2bff53), Windows laptop, CPU, Python 3.12.7,
+declared dependencies installed:
+
+    python -m pytest -q -p no:cacheprovider tests
+
+    601 passed in 150.23s (0:02:30)
